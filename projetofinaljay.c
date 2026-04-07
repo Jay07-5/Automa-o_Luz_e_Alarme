@@ -10,7 +10,7 @@
 #define WIFI_PASSWORD "JJM07042005"
 
 //PINOS 
-#define LED_PIN 25
+#define LED_PIN 13
 #define ADC_PIN 26
 #define BUZZER_PIN 15
 #define Joystick_X_PIN 27
