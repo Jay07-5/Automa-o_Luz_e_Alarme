@@ -6,8 +6,8 @@
 #include "pico/cyw43_arch.h"
 
 //WI-FI
-#define WIFI_SSID "Jay"
-#define WIFI_PASSWORD "12345678"
+#define WIFI_SSID "JAYSSA MARIA"
+#define WIFI_PASSWORD "JJM07042005"
 
 //PINOS 
 #define LED_PIN 25
